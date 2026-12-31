@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aymanamin.family",
+      "sha256_cert_fingerprints": [
+        "DC:F4:8E:EA:70:5C:97:E2:EB:35:5C:34:01:62:3A:BA:E0:2F:ED:FD:A6:28:27:11:69:84:83:F7:96:32:DB:56",
+        "22:07:F3:68:23:1D:FB:CE:5D:5B:86:E3:AA:0F:F9:EB:E8:17:11:9F:6B:C7:C2:18:92:81:63:32:5D:83:50:BA",
+        "C5:1F:6F:F9:5C:91:0B:D6:69:83:27:0E:27:4B:CF:D3:96:12:49:EB:4D:C9:02:8D:95:50:9E:12:8E:7E:F5:51"
+      ]
+    }
+  }
+]
